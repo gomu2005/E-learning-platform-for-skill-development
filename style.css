@@ -1,0 +1,78 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background: #1e3a8a;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem;
+  background: #2563eb;
+  color: #fff;
+}
+
+.course-list {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: #10b981;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.lesson {
+  background: #fff;
+  margin: 1rem auto;
+  width: 80%;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.quiz {
+  width: 80%;
+  margin: 2rem auto;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
